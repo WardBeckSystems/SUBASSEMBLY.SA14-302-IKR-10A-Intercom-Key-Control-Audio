@@ -13,7 +13,7 @@ Ward-Beck Systems sub-assembly SA14-302. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-302 - IKR-10A INTERCOM KEY CONTROL & AUDIO FUNCTIONAL`
+- [14-302 - IKR-10A INTERCOM KEY CONTROL & AUDIO FUNCTIONAL](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-302%20-%20IKR-10A%20INTERCOM%20KEY%20CONTROL%20%26%20AUDIO%20FUNCTIONAL/)
 
 ## Variants
 
